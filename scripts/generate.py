@@ -67,6 +67,36 @@ def _style_sample() -> str:
     return f"Файл: {sample.name}\n\n{text[:2500]}"
 
 
+def _recent_lesson_titles(limit: int = 8) -> list[str]:
+    """Темы последних N тренировок — для анти-повтора в expansion.
+
+    Берёт `<title>` из `trainings/training_*.html`, сортирует по дате
+    (убывание), вычищает служебные префиксы. Пустой список если файлов
+    нет. Нужен, чтобы модель не выдавала 10 тренировок подряд по одной
+    и той же теме.
+    """
+    tdir = common.REPO_ROOT / "trainings"
+    if not tdir.exists():
+        return []
+    files = sorted(tdir.glob("training_*.html"), reverse=True)[:limit]
+    titles: list[str] = []
+    title_re = re.compile(r"<title>(.*?)</title>", re.IGNORECASE | re.DOTALL)
+    for f in files:
+        try:
+            html = f.read_text(encoding="utf-8")
+        except OSError:
+            continue
+        m = title_re.search(html)
+        if not m:
+            continue
+        t = re.sub(r"<[^>]+>", "", m.group(1)).strip()
+        # вычищаем служебное: «🇹🇷 Турецкий — 11 ноября 2026 · »
+        t = re.sub(r"^🇹🇷\s*Турецкий\s*[—-]\s*\d+\s*\S+\s+\d+\s*·\s*",
+                   "", t)
+        titles.append(t)
+    return titles
+
+
 def _lesson_index() -> list[tuple[str, str]]:
     """Список (имя файла, первая значимая строка с заголовком) всех материалов.
 
@@ -716,13 +746,53 @@ def _build_user_message(today: str, progress: dict, style: str,
     # последнего урока, упор на повторение и новые темы вне Cowork-материалов.
     mode_block = ""
     if mode == "expansion":
+        recent_titles = _recent_lesson_titles(limit=8)
+        recent_block = ""
+        if recent_titles:
+            recent_lines = "\n".join(f"  {i+1}. {t}" for i, t in enumerate(recent_titles))
+            recent_block = (
+                f"\n**ПОСЛЕДНИЕ {len(recent_titles)} ТЕМ (не повторять — "
+                f"ученик жалуется, что ты крутишь одни и те же):**\n"
+                f"{recent_lines}\n\n"
+            )
         mode_block = (
-            f"\n**РЕЖИМ EXPANSION** (после завершения курса Cowork): "
-            f"новые темы — твой выбор по уровню ученика (каузатив, пассив, "
-            f"плюсквамперфект, косвенная речь, идиомы, частотные сложные "
-            f"конструкции). Активное повторение тем из `completed_lessons` "
-            f"через recall и упражнения. Удвоенный объём словарной "
-            f"практики.\n"
+            f"\n**РЕЖИМ EXPANSION** — курс Cowork пройден (60+ уроков, "
+            f"long_term 600+ слов). Главная ошибка последних 4 месяцев: "
+            f"бот застрял на связке «каузатив ↔ пассив», выдавая 17 "
+            f"тренировок с 4 темами. Это плохо.\n"
+            f"{recent_block}"
+            f"**Выбирай тему СЕГОДНЯ из одной из категорий, обязательно "
+            f"НЕ ПОВТОРЯЯ последние.** Хорошие направления:\n"
+            f"- **Тонкие грамматические темы:** `-mIş` vs `-DI` (слухи "
+            f"vs факт), `-mAlI` (долженствование), `-SE-DI` (условное "
+            f"прошедшее), `-ebilmek` возможность, `-se bile` (хоть "
+            f"бы), relative clauses с посессивом, `-DIğIndA/-IncE` "
+            f"(когда).\n"
+            f"- **Бытовые сценарии** (ОЧЕНЬ ВАЖНЫ): в кафе/ресторане, "
+            f"у врача (симптомы, боль, запись), на вокзале/в "
+            f"аэропорту, в банке/банкомате, спор о цене на базаре, "
+            f"знакомство и small-talk, звонок в службу поддержки, "
+            f"аренда жилья, покупка одежды, запись к мастеру.\n"
+            f"- **Фразеологизмы и устойчивые выражения:** `canım`, "
+            f"`aklına gelmek`, `kafa karıştırmak`, пословицы (`damlaya "
+            f"damlaya göl olur`), цветовые идиомы (`kara kara "
+            f"düşünmek`).\n"
+            f"- **Разговорные частицы:** `işte`, `ya`, `yani`, `canım`, "
+            f"`şöyle`, `aslında`, `galiba` — как они меняют тон.\n"
+            f"- **Эмоциональная речь:** восклицания, выражения "
+            f"удивления / согласия / возражения / комплиментов, "
+            f"сожаления.\n"
+            f"- **Культурные блоки:** праздники (bayram), еда "
+            f"(meze/kebap/çay-культура), семейные обращения "
+            f"(abla/ağabey/teyze), подарки, этикет.\n"
+            f"- **Служебные формы:** письма (неформальное/деловое), "
+            f"email-формулы, SMS-сокращения.\n\n"
+            f"**Правило:** если из последних 8 тем 3+ подряд — "
+            f"грамматика, обязательно переключись на бытовой сценарий "
+            f"или фразеологию.\n"
+            f"**Активное повторение weak_topics** через расширенный "
+            f"Recall (3–4 задачи вместо 2) по этим темам — они "
+            f"приоритетнее новой грамматики.\n"
         )
 
     material_block = ""
