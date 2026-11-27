@@ -4238,6 +4238,45 @@
     "future -EcEK",
     "nominal predicate değil"
   ],
-  "pending_manifest": null,
-  "pending_since": null
+  "pending_manifest": {
+    "lesson_number": 61,
+    "lesson_title": "У ВРАЧА — симптомы, жалобы, запись на приём",
+    "session_number": 1,
+    "is_new_lesson": true,
+    "new_words": [
+      {
+        "tr": "vurmak",
+        "ru": "ударять / бить"
+      },
+      {
+        "tr": "indirmek",
+        "ru": "опускать / снижать / скачивать"
+      },
+      {
+        "tr": "yerleştirmek",
+        "ru": "размещать / устанавливать"
+      },
+      {
+        "tr": "yerleşmek",
+        "ru": "обосноваться / поселиться"
+      },
+      {
+        "tr": "sınır",
+        "ru": "граница / предел"
+      },
+      {
+        "tr": "engel",
+        "ru": "препятствие / помеха"
+      },
+      {
+        "tr": "tehlike",
+        "ru": "опасность"
+      },
+      {
+        "tr": "yöntem",
+        "ru": "метод / способ"
+      }
+    ]
+  },
+  "pending_since": "2026-11-27"
 }
