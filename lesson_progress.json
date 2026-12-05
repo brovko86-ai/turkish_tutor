@@ -4262,6 +4262,45 @@
     "ablative -den/-dan",
     "possessive suffix"
   ],
-  "pending_manifest": null,
-  "pending_since": null
+  "pending_manifest": {
+    "lesson_number": 62,
+    "lesson_title": "В КАФЕ И РЕСТОРАНЕ — заказ, счёт, предпочтения",
+    "session_number": 1,
+    "is_new_lesson": true,
+    "new_words": [
+      {
+        "tr": "toplanmak",
+        "ru": "собираться / встречаться (о людях)"
+      },
+      {
+        "tr": "bölmek",
+        "ru": "делить / разделять"
+      },
+      {
+        "tr": "birleştirmek",
+        "ru": "объединять / совмещать"
+      },
+      {
+        "tr": "ayırmak",
+        "ru": "разделять / откладывать / резервировать"
+      },
+      {
+        "tr": "istisna",
+        "ru": "исключение"
+      },
+      {
+        "tr": "benzer",
+        "ru": "похожий / аналогичный"
+      },
+      {
+        "tr": "farklı",
+        "ru": "другой / различный"
+      },
+      {
+        "tr": "zorunlu",
+        "ru": "обязательный / вынужденный"
+      }
+    ]
+  },
+  "pending_since": "2026-12-05"
 }
