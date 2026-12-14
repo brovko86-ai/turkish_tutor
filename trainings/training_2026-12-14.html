@@ -1,0 +1,687 @@
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🇹🇷 Турецкий — 14 декабря 2026 · Урок 63 · Сессия 1 · На вокзале и в аэропорту</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',system-ui,sans-serif;background:#0f1117;color:#e8e8e8;min-height:100vh;padding:20px}
+.container{max-width:960px;margin:0 auto}
+header{text-align:center;padding:30px 0 22px;border-bottom:1px solid #2a2a3a;margin-bottom:30px}
+header h1{font-size:1.35rem;color:#fff;margin-bottom:8px;line-height:1.4}
+header p{color:#888;font-size:0.88rem;margin-top:4px}
+.badge{display:inline-block;background:#8e44ad;color:white;padding:3px 12px;border-radius:20px;font-size:0.76rem;margin:4px 3px 0}
+.badge-exp{background:#c0392b}
+.badge-sess{background:#1a6b9a}
+.section{background:#181a24;border-radius:14px;padding:26px;margin-bottom:24px;border:1px solid #2a2a3a}
+.section h2{font-size:1.12rem;color:#f39c12;margin-bottom:16px;display:flex;align-items:center;gap:8px}
+.section h3{font-size:0.95rem;color:#3498db;margin:20px 0 10px}
+.formula{background:#1e2030;border-left:4px solid #e74c3c;padding:13px 18px;border-radius:0 10px 10px 0;margin:14px 0;font-family:'Courier New',monospace;font-size:0.88rem;color:#f8f8f2;line-height:2.2}
+.example-box{background:#1a1c2a;border-radius:10px;padding:12px 15px;margin:8px 0;border:1px solid #2a2d40}
+.example-box .tr{color:#2ecc71;font-size:1rem;font-weight:600}
+.example-box .decomp{color:#9b59b6;font-size:0.79rem;margin:3px 0}
+.example-box .ru{color:#bbb;font-size:0.87rem}
+.highlight{color:#e74c3c;font-weight:bold}
+.hl-blue{color:#3498db;font-weight:bold}
+.hl-green{color:#2ecc71;font-weight:bold}
+.hl-orange{color:#f39c12;font-weight:bold}
+.hl-purple{color:#9b59b6;font-weight:bold}
+.dikkat{background:#2d1a1a;border:1px solid #c0392b;border-radius:10px;padding:13px 17px;margin:13px 0;font-size:0.9rem;line-height:1.8}
+.dikkat strong{color:#e74c3c}
+.tip{background:#1a2a1a;border:1px solid #27ae60;border-radius:10px;padding:13px 17px;margin:13px 0;font-size:0.9rem;line-height:1.8;color:#ccc}
+.tip strong{color:#2ecc71}
+.vocab-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin:12px 0}
+.vocab-card{background:#1e2030;border:1px solid #2a2d40;border-radius:10px;padding:12px 14px;cursor:pointer;transition:all 0.25s;position:relative;min-height:70px;user-select:none}
+.vocab-card:hover{border-color:#f39c12;transform:translateY(-2px)}
+.vocab-card .tr-word{font-size:1rem;font-weight:700;color:#fff}
+.vocab-card .ru-word{font-size:0.85rem;color:#888;margin-top:5px;display:none}
+.vocab-card.revealed .ru-word{display:block;color:#2ecc71}
+.vocab-card .part{font-size:0.72rem;color:#555;position:absolute;top:8px;right:10px}
+.exercise{background:#1e2030;border-radius:10px;padding:16px 18px;margin:12px 0;border:1px solid #2a2d40}
+.exercise p{margin-bottom:10px;line-height:1.7;font-size:0.95rem}
+.exercise .hint{font-size:0.8rem;color:#666;margin-top:6px;font-style:italic}
+.mc-options{display:flex;flex-direction:column;gap:8px;margin-top:10px}
+.mc-btn{background:#1a1c2a;border:1px solid #2a2d40;border-radius:8px;padding:9px 14px;color:#e8e8e8;cursor:pointer;text-align:left;font-size:0.9rem;transition:all 0.2s}
+.mc-btn:hover:not(:disabled){border-color:#f39c12;background:#22243a}
+.mc-btn:disabled{cursor:default}
+.correct-choice{background:#1a2a1e!important;border-color:#2ecc71!important;color:#2ecc71!important}
+.wrong-choice{background:#2d1010!important;border-color:#e74c3c!important;color:#e74c3c!important}
+.feedback{font-size:0.85rem;margin-top:8px;padding:6px 10px;border-radius:6px;display:none}
+.feedback.ok{display:block;background:#1a2a1e;color:#2ecc71;border:1px solid #2ecc71}
+.feedback.err{display:block;background:#2d1010;color:#e74c3c;border:1px solid #e74c3c}
+input.answer-input{background:#1a1c2a;border:1px solid #2a2d40;border-radius:8px;padding:8px 12px;color:#e8e8e8;font-size:0.9rem;width:100%;margin-top:8px;outline:none}
+input.answer-input:focus{border-color:#3498db}
+input.answer-input.correct{border-color:#2ecc71;background:#1a2a1e}
+input.answer-input.wrong{border-color:#e74c3c;background:#2d1010}
+.check-btn{background:#2a2d40;border:1px solid #3a3d50;border-radius:8px;padding:7px 16px;color:#e8e8e8;cursor:pointer;font-size:0.85rem;margin-top:8px;transition:all 0.2s}
+.check-btn:hover:not(:disabled){background:#3a3d50}
+.check-btn:disabled{opacity:0.5;cursor:default}
+.new-word-card{background:#1e2030;border:1px solid #2a2d40;border-radius:12px;padding:16px 18px;margin:10px 0}
+.new-word-card .tw{font-size:1.15rem;font-weight:700;color:#f39c12}
+.new-word-card .rw{font-size:0.9rem;color:#2ecc71;margin:4px 0}
+.new-word-card .ex{font-size:0.85rem;color:#bbb;margin-top:6px;line-height:1.6;border-top:1px solid #2a2d40;padding-top:8px}
+.review-item{background:#1e2030;border-radius:8px;padding:12px 16px;margin:8px 0;border-left:3px solid #3498db;font-size:0.9rem;line-height:1.7}
+.review-item strong{color:#3498db}
+table.conj{width:100%;border-collapse:collapse;margin:12px 0;font-size:0.88rem}
+table.conj th{background:#1a1c2a;color:#f39c12;padding:8px 10px;text-align:left;border:1px solid #2a2d40}
+table.conj td{padding:8px 10px;border:1px solid #2a2d40;color:#e8e8e8}
+table.conj td.pron{color:#9b59b6;font-weight:600}
+table.conj td.form{color:#2ecc71;font-weight:600}
+table.conj tr:nth-child(even) td{background:#1a1c2a}
+.vocab-trainer{background:linear-gradient(135deg,#1a1d2e 0%,#181a24 100%);border:1px solid #2a2a3a}
+.trainer-progress{font-size:0.95rem;color:#bbb;text-align:right;margin-bottom:10px}
+.trainer-progress .score{color:#2ecc71;font-weight:700;font-size:1.1rem}
+.match-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}
+.match-card{background:#1e2030;border:2px solid #2a2d40;border-radius:8px;padding:10px 14px;cursor:pointer;color:#e8e8e8;font-size:0.98rem;transition:all 0.2s;text-align:center}
+.match-card.selected{border-color:#f39c12;background:#2a2415}
+.match-card.matched-ok{border-color:#2ecc71;background:#1a2a1e;cursor:default;opacity:0.5;pointer-events:none}
+.match-card.matched-fail{border-color:#e74c3c;background:#2d1010;animation:shake 0.4s}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.trainer-summary{background:#1e2030;border-radius:10px;padding:16px 20px;margin-top:18px;line-height:1.7;display:none}
+.trainer-summary.shown{display:block}
+.trainer-summary .verdict{font-size:1.1rem;font-weight:600}
+.weak-list{color:#f39c12;font-style:italic}
+.learned-section{background:#1a2a1a;border:1px solid #27ae60;border-radius:12px;padding:18px;margin-top:20px;display:none}
+.learned-section h3{color:#2ecc71;margin-bottom:10px}
+.copy-btn{background:#27ae60;border:none;border-radius:8px;padding:8px 16px;color:#fff;cursor:pointer;font-size:0.88rem;margin-top:8px}
+.copy-btn:hover{background:#2ecc71}
+code.learned-cmd{display:block;background:#1e2030;border-radius:6px;padding:8px 12px;color:#f39c12;font-size:0.85rem;margin:8px 0;word-break:break-all}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+<h1>🇹🇷 На вокзале и в аэропорту — билеты, расписание, объявления</h1>
+<p>14 декабря 2026</p>
+<span class="badge badge-exp">EXPANSION</span>
+<span class="badge badge-sess">Урок 63 · Сессия 1</span>
+<span class="badge" style="background:#2c7a2c">Новая тема</span>
+</header>
+<section class="section">
+<h2>📚 Словарная разминка</h2>
+<p style="color:#888;font-size:0.88rem;margin-bottom:14px">Слова из прошлой тренировки. Нажми на карточку — покажется перевод.</p>
+<div class="vocab-grid">
+<div class="vocab-card" onclick="this.classList.toggle('revealed')"><span class="part">гл.</span><div class="tr-word">toplanmak</div><div class="ru-word">собираться / встречаться</div></div>
+<div class="vocab-card" onclick="this.classList.toggle('revealed')"><span class="part">гл.</span><div class="tr-word">bölmek</div><div class="ru-word">делить / разделять</div></div>
+<div class="vocab-card" onclick="this.classList.toggle('revealed')"><span class="part">гл.</span><div class="tr-word">birleştirmek</div><div class="ru-word">объединять / совмещать</div></div>
+<div class="vocab-card" onclick="this.classList.toggle('revealed')"><span class="part">гл.</span><div class="tr-word">ayırmak</div><div class="ru-word">разделять / резервировать</div></div>
+<div class="vocab-card" onclick="this.classList.toggle('revealed')"><span class="part">сущ.</span><div class="tr-word">istisna</div><div class="ru-word">исключение</div></div>
+<div class="vocab-card" onclick="this.classList.toggle('revealed')"><span class="part">прил.</span><div class="tr-word">benzer</div><div class="ru-word">похожий / аналогичный</div></div>
+<div class="vocab-card" onclick="this.classList.toggle('revealed')"><span class="part">прил.</span><div class="tr-word">farklı</div><div class="ru-word">другой / различный</div></div>
+<div class="vocab-card" onclick="this.classList.toggle('revealed')"><span class="part">прил.</span><div class="tr-word">zorunlu</div><div class="ru-word">обязательный / вынужденный</div></div>
+</div>
+</section>
+<section class="section vocab-trainer">
+<h2>🧠 Словарный тренажёр</h2>
+<p style="color:#bbb;line-height:1.7;margin-bottom:14px">Пять упражнений на 8–12 минут — главный двигатель долгой памяти. Отвечай не глядя в подсказки.</p>
+<div class="trainer-progress">Счёт: <span class="score" id="t-score">0</span> / <span id="t-total">22</span></div>
+<h3>Часть 1 · Распознавание (TR → RU)</h3>
+<div class="exercise">
+<p>Что значит <strong style="color:#f39c12">karışmak</strong>?</p>
+<div class="mc-options">
+<button class="mc-btn" data-correct="false" onclick="trainerMC(this,false,'karışmak')">жечь / зажигать</button>
+<button class="mc-btn" data-correct="true" onclick="trainerMC(this,true,'karışmak')">вмешиваться / перемешиваться</button>
+<button class="mc-btn" data-correct="false" onclick="trainerMC(this,false,'karışmak')">привязываться / подключаться</button>
+<button class="mc-btn" data-correct="false" onclick="trainerMC(this,false,'karışmak')">рвать / разрывать</button>
+</div>
+</div>
+<div class="exercise">
+<p>Что значит <strong style="color:#f39c12">yakmak</strong>?</p>
+<div class="mc-options">
+<button class="mc-btn" data-correct="false" onclick="trainerMC(this,false,'yakmak')">добровольный</button>
+<button class="mc-btn" data-correct="false" onclick="trainerMC(this,false,'yakmak')">вмешиваться</button>
+<button class="mc-btn" data-correct="false" onclick="trainerMC(this,false,'yakmak')">рвать / разрывать</button>
+<button class="mc-btn" data-correct="true" onclick="trainerMC(this,true,'yakmak')">жечь / зажигать / включать (свет)</button>
+</div>
+</div>
+<div class="exercise" data-weak="incelemek">
+<p>Что значит <strong style="color:#f39c12">incelemek</strong>?</p>
+<div class="mc-options">
+<button class="mc-btn" data-correct="false" onclick="trainerMC(this,false,'incelemek')">закреплять / укреплять</button>
+<button class="mc-btn" data-correct="true" onclick="trainerMC(this,true,'incelemek')">изучать / рассматривать / проверять</button>
+<button class="mc-btn" data-correct="false" onclick="trainerMC(this,false,'incelemek')">предполагать / допускать</button>
+<button class="mc-btn" data-correct="false" onclick="trainerMC(this,false,'incelemek')">гасить / тушить</button>
+</div>
+</div>
+<div class="exercise" data-weak="gelenek">
+<p>Что значит <strong style="color:#f39c12">gelenek</strong>?</p>
+<div class="mc-options">
+<button class="mc-btn" data-correct="false" onclick="trainerMC(this,false,'gelenek')">исключение</button>
+<button class="mc-btn" data-correct="true" onclick="trainerMC(this,true,'gelenek')">традиция / обычай</button>
+<button class="mc-btn" data-correct="false" onclick="trainerMC(this,false,'gelenek')">свобода</button>
+<button class="mc-btn" data-correct="false" onclick="trainerMC(this,false,'gelenek')">интерес / внимание</button>
+</div>
+</div>
+<div class="exercise" data-weak="üzüntü">
+<p>Что значит <strong style="color:#f39c12">üzüntü</strong>?</p>
+<div class="mc-options">
+<button class="mc-btn" data-correct="false" onclick="trainerMC(this,false,'üzüntü')">смелость</button>
+<button class="mc-btn" data-correct="false" onclick="trainerMC(this,false,'üzüntü')">приглашение</button>
+<button class="mc-btn" data-correct="true" onclick="trainerMC(this,true,'üzüntü')">грусть / печаль / огорчение</button>
+<button class="mc-btn" data-correct="false" onclick="trainerMC(this,false,'üzüntü')">зрелость</button>
+</div>
+</div>
+<div class="exercise" data-weak="cesur">
+<p>Что значит <strong style="color:#f39c12">cesur</strong>?</p>
+<div class="mc-options">
+<button class="mc-btn" data-correct="false" onclick="trainerMC(this,false,'cesur')">временный</button>
+<button class="mc-btn" data-correct="true" onclick="trainerMC(this,true,'cesur')">смелый / храбрый</button>
+<button class="mc-btn" data-correct="false" onclick="trainerMC(this,false,'cesur')">зрелый</button>
+<button class="mc-btn" data-correct="false" onclick="trainerMC(this,false,'cesur')">общий / совместный</button>
+</div>
+</div>
+<h3>Часть 2 · Воспроизведение (RU → TR)</h3>
+<div class="exercise">
+<p>«Постоянный / долговременный» по-турецки:</p>
+<div class="mc-options">
+<button class="mc-btn" data-correct="false" onclick="trainerMC(this,false,'kalıcı')">geçici</button>
+<button class="mc-btn" data-correct="false" onclick="trainerMC(this,false,'kalıcı')">zorunlu</button>
+<button class="mc-btn" data-correct="true" onclick="trainerMC(this,true,'kalıcı')">kalıcı</button>
+<button class="mc-btn" data-correct="false" onclick="trainerMC(this,false,'kalıcı')">gönüllü</button>
+</div>
+</div>
+<div class="exercise">
+<p>«Добровольный / доброволец» по-турецки:</p>
+<div class="mc-options">
+<button class="mc-btn" data-correct="false" onclick="trainerMC(this,false,'gönüllü')">ortak</button>
+<button class="mc-btn" data-correct="true" onclick="trainerMC(this,true,'gönüllü')">gönüllü</button>
+<button class="mc-btn" data-correct="false" onclick="trainerMC(this,false,'gönüllü')">kalıcı</button>
+<button class="mc-btn" data-correct="false" onclick="trainerMC(this,false,'gönüllü')">benzer</button>
+</div>
+</div>
+<div class="exercise" data-weak="varsaymak">
+<p>«Предполагать / допускать» по-турецки:</p>
+<div class="mc-options">
+<button class="mc-btn" data-correct="false" onclick="trainerMC(this,false,'varsaymak')">yorumlamak</button>
+<button class="mc-btn" data-correct="false" onclick="trainerMC(this,false,'varsaymak')">incelemek</button>
+<button class="mc-btn" data-correct="false" onclick="trainerMC(this,false,'varsaymak')">pekiştirmek</button>
+<button class="mc-btn" data-correct="true" onclick="trainerMC(this,true,'varsaymak')">varsaymak</button>
+</div>
+</div>
+<div class="exercise" data-weak="ilgi">
+<p>«Интерес / внимание» по-турецки:</p>
+<div class="mc-options">
+<button class="mc-btn" data-correct="true" onclick="trainerMC(this,true,'ilgi')">ilgi</button>
+<button class="mc-btn" data-correct="false" onclick="trainerMC(this,false,'ilgi')">üzüntü</button>
+<button class="mc-btn" data-correct="false" onclick="trainerMC(this,false,'ilgi')">özgürlük</button>
+<button class="mc-btn" data-correct="false" onclick="trainerMC(this,false,'ilgi')">davet</button>
+</div>
+</div>
+<div class="exercise" data-weak="kaydetmek">
+<p>«Записывать / сохранять / регистрировать» по-турецки:</p>
+<div class="mc-options">
+<button class="mc-btn" data-correct="false" onclick="trainerMC(this,false,'kaydetmek')">üstlenmek</button>
+<button class="mc-btn" data-correct="false" onclick="trainerMC(this,false,'kaydetmek')">ilerlemek</button>
+<button class="mc-btn" data-correct="true" onclick="trainerMC(this,true,'kaydetmek')">kaydetmek</button>
+<button class="mc-btn" data-correct="false" onclick="trainerMC(this,false,'kaydetmek')">yorumlamak</button>
+</div>
+</div>
+<h3>Часть 3 · Сопоставь пары</h3>
+<p style="color:#888;font-size:0.9rem">Кликай парами: сначала турецкое слово, потом его перевод.</p>
+<div class="match-grid" id="match-grid">
+<div class="match-card" data-id="1" data-side="tr" onclick="matchSelect(this)">bağlanmak</div>
+<div class="match-card" data-id="4" data-side="ru" onclick="matchSelect(this)">гасить / тушить</div>
+<div class="match-card" data-id="2" data-side="tr" onclick="matchSelect(this)">yırtmak</div>
+<div class="match-card" data-id="5" data-side="ru" onclick="matchSelect(this)">общий / партнёр</div>
+<div class="match-card" data-id="3" data-side="tr" onclick="matchSelect(this)">pekiştirmek</div>
+<div class="match-card" data-id="1" data-side="ru" onclick="matchSelect(this)">привязываться / подключаться</div>
+<div class="match-card" data-id="4" data-side="tr" onclick="matchSelect(this)">söndürmek</div>
+<div class="match-card" data-id="2" data-side="ru" onclick="matchSelect(this)">рвать / разрывать</div>
+<div class="match-card" data-id="5" data-side="tr" onclick="matchSelect(this)">ortak</div>
+<div class="match-card" data-id="6" data-side="ru" onclick="matchSelect(this)">временный</div>
+<div class="match-card" data-id="6" data-side="tr" onclick="matchSelect(this)">geçici</div>
+<div class="match-card" data-id="3" data-side="ru" onclick="matchSelect(this)">закреплять / укреплять</div>
+</div>
+<h3>Часть 4 · Вставь слово в пропуск</h3>
+<div class="exercise" data-weak="özgürlük">
+<p>Türkiye'de basın <strong style="color:#f39c12">______</strong> çok önemlidir. — «Свобода прессы в Турции очень важна.»</p>
+<input class="answer-input" id="fill1" type="text" placeholder="введи нужное слово">
+<button class="check-btn" onclick="trainerType('fill1','özgürlüğü','özgürlük')">Проверить</button>
+<div class="feedback" id="fill1-fb"></div>
+<div class="hint">Слово «свобода» — özgürlük; здесь оно стоит в винительном падеже (-ü), т.к. определённый объект при önemlidir — но здесь субъект «basın özgürlüğü» = «свобода прессы» (притяжательная конструкция: basın + özgürlük → özgürlüğü).</div>
+</div>
+<div class="exercise" data-weak="çözülmek">
+<p>Sorun sonunda <strong style="color:#f39c12">______</strong>. — «Проблема в конце концов решилась.»</p>
+<input class="answer-input" id="fill2" type="text" placeholder="введи нужное слово">
+<button class="check-btn" onclick="trainerType('fill2','çözüldü','çözülmek')">Проверить</button>
+<div class="feedback" id="fill2-fb"></div>
+<div class="hint">Пассивный глагол çözülmek («решаться») в прошедшем -DI: çözül + dü (задний передний ряд ü → -dü).</div>
+</div>
+<div class="exercise" data-weak="duyulmak">
+<p>Müzik uzaktan da <strong style="color:#f39c12">______</strong>. — «Музыка слышалась даже издалека.»</p>
+<input class="answer-input" id="fill3" type="text" placeholder="введи нужное слово">
+<button class="check-btn" onclick="trainerType('fill3','duyuldu','duyulmak')">Проверить</button>
+<div class="feedback" id="fill3-fb"></div>
+<div class="hint">duyulmak = пассив от duymak («слышать»); прошедшее -DI после u → -du.</div>
+</div>
+<h3>Часть 5 · Переведи с русского на турецкий</h3>
+<div class="exercise">
+<p>«Он привязался к этому месту.» — используй <em>bağlanmak</em>, прошедшее -DI.</p>
+<input class="answer-input" id="free1" type="text" placeholder="введи перевод">
+<button class="check-btn" onclick="trainerType('free1','Buraya bağlandı','bağlanmak')">Проверить</button>
+<div class="feedback" id="free1-fb"></div>
+<div class="hint">bağlan- + dı; «к этому месту» = buraya (дательный от burası).</div>
+</div>
+<div class="exercise">
+<p>«Не вмешивайся в это!» — используй <em>karışmak</em>, повелительное наклонение отрицательное.</p>
+<input class="answer-input" id="free2" type="text" placeholder="введи перевод">
+<button class="check-btn" onclick="trainerType('free2','Karışma!','karışmak')">Проверить</button>
+<div class="feedback" id="free2-fb"></div>
+<div class="hint">Отрицательный императив 2sg: глагольный корень + -ma/-me; karış + ma → Karışma!</div>
+</div>
+<div class="exercise" data-weak="ilerlemek">
+<p>«Я продолжаю прогрессировать в турецком.» — используй <em>ilerlemek</em>, настоящее -yor.</p>
+<input class="answer-input" id="free3" type="text" placeholder="введи перевод">
+<button class="check-btn" onclick="trainerType('free3','Türkçede ilerliyorum','ilerlemek')">Проверить</button>
+<div class="feedback" id="free3-fb"></div>
+<div class="hint">ilerle- → буфер, -yor + 1sg (-um): ilerli-yor-um; «в турецком» = Türkçe-de.</div>
+</div>
+<div class="trainer-summary" id="t-summary"></div>
+</section>
+<section class="section">
+<h2>⚡ Recall — грамматика</h2>
+<p style="color:#888;font-size:0.88rem;margin-bottom:14px">Быстрые проверки по ранее пройденным темам.</p>
+<div class="exercise">
+<p><strong>Дательный -e/-a.</strong> Поставь слово в нужную форму: «Я иду на вокзал» — tren istasyonu → ?</p>
+<div class="mc-options">
+<button class="mc-btn" data-correct="false" onclick="checkMC(this)">tren istasyondan</button>
+<button class="mc-btn" data-correct="false" onclick="checkMC(this)">tren istasyonda</button>
+<button class="mc-btn" data-correct="true" onclick="checkMC(this)">tren istasyonuna</button>
+<button class="mc-btn" data-correct="false" onclick="checkMC(this)">tren istasyonun</button>
+</div>
+<div class="hint">İstasyon + притяжательный (3sg «его») → istasyonu, затем дательный -na: istasyonuna.</div>
+</div>
+<div class="exercise">
+<p><strong>Аблатив -den/-dan.</strong> Переведи: «Поезд отправляется с третьей платформы.» — üçüncü peron → ?</p>
+<div class="mc-options">
+<button class="mc-btn" data-correct="false" onclick="checkMC(this)">üçüncü perona</button>
+<button class="mc-btn" data-correct="true" onclick="checkMC(this)">üçüncü perondan</button>
+<button class="mc-btn" data-correct="false" onclick="checkMC(this)">üçüncü peronda</button>
+<button class="mc-btn" data-correct="false" onclick="checkMC(this)">üçüncü peronu</button>
+</div>
+<div class="hint">Значение «с / от места» — это аблатив -dan (после заднего гласного o).</div>
+</div>
+<div class="exercise">
+<p><strong>Прошедшее -DI.</strong> Поставь в прош. время (1sg): uçmak → я летел/летела.</p>
+<div class="mc-options">
+<button class="mc-btn" data-correct="false" onclick="checkMC(this)">uçacaktım</button>
+<button class="mc-btn" data-correct="false" onclick="checkMC(this)">uçuyorum</button>
+<button class="mc-btn" data-correct="true" onclick="checkMC(this)">uçtum</button>
+<button class="mc-btn" data-correct="false" onclick="checkMC(this)">uçdum</button>
+</div>
+<div class="hint">Корень uç- оканчивается на ç (жёсткий согласный из FSTKÇŞHP) → -DI превращается в -TI: uç+tu+m.</div>
+</div>
+<div class="exercise">
+<p><strong>Локатив -de/-da.</strong> «Я жду в зале ожидания.» — bekleme salonu → ?</p>
+<div class="mc-options">
+<button class="mc-btn" data-correct="false" onclick="checkMC(this)">bekleme salonundan</button>
+<button class="mc-btn" data-correct="true" onclick="checkMC(this)">bekleme salonunda</button>
+<button class="mc-btn" data-correct="false" onclick="checkMC(this)">bekleme salonuna</button>
+<button class="mc-btn" data-correct="false" onclick="checkMC(this)">bekleme salonunu</button>
+</div>
+<div class="hint">Место нахождения = локатив -da (задний гласный o); салон уже с посессивом → salonun + da.</div>
+</div>
+</section>
+<section class="section">
+<h2>🎯 Глагол дня — <span style="color:#f39c12">yakmak</span></h2>
+<p style="color:#bbb;margin-bottom:14px">Жечь / зажигать / включать (свет, огонь). Переходный глагол: управляет винительным падежом (neyi? → -ı/-i/-u/-ü).</p>
+<div class="formula">
+Формула: (кто?) + (что? — вин.п.) + yak- + (время) + (личное окончание)
+<br>Антоним: söndürmek — гасить / тушить / выключать
+</div>
+<h3>Спряжение</h3>
+<table class="conj">
+<tr><th>Лицо</th><th>Настоящее (-yor)</th><th>Прошедшее (-DI)</th><th>Будущее (-AcAK)</th></tr>
+<tr><td class="pron">ben</td><td class="form">yakıyorum</td><td class="form">yaktım</td><td class="form">yakacağım</td></tr>
+<tr><td class="pron">sen</td><td class="form">yakıyorsun</td><td class="form">yaktın</td><td class="form">yakacaksın</td></tr>
+<tr><td class="pron">o</td><td class="form">yakıyor</td><td class="form">yaktı</td><td class="form">yakacak</td></tr>
+<tr><td class="pron">biz</td><td class="form">yakıyoruz</td><td class="form">yaktık</td><td class="form">yakacağız</td></tr>
+<tr><td class="pron">siz</td><td class="form">yakıyorsunuz</td><td class="form">yaktınız</td><td class="form">yakacaksınız</td></tr>
+<tr><td class="pron">onlar</td><td class="form">yakıyorlar</td><td class="form">yaktılar</td><td class="form">yakacaklar</td></tr>
+</table>
+<div class="dikkat"><strong>DİKKAT!</strong> Корень yak- оканчивается на <strong>k</strong> (жёсткий согласный, FSTKÇŞHP) → суффикс -DI становится -TI: yak + tı = <strong>yaktı</strong>. Также в будущем: yak + acak → yakacak, но при личном -ım/-ız согласный k → ğ: <strong>yakacağım</strong>.</div>
+<h3>Живые примеры</h3>
+<div class="example-box"><div class="tr">Işığı yaktım.</div><div class="decomp">ışık + -ı (вин.) | yak + tı + m</div><div class="ru">Я включил(а) свет.</div></div>
+<div class="example-box"><div class="tr">Ateş yakmak yasaktır.</div><div class="decomp">ateş (огонь) | yak-mak (инф.) | yasak+tır</div><div class="ru">Разжигать огонь запрещено.</div></div>
+<div class="example-box"><div class="tr">Neden mumu söndürdün? Ben onu yeni yakmıştım.</div><div class="decomp">söndür+dün | yeni = «только что» | yak+mış+tı+m</div><div class="ru">Зачем ты потушил(а) свечу? Я её только что зажёг(зажгла).</div></div>
+<div class="example-box"><div class="tr">Sigarayı bahçede yakacaksın, içeride değil.</div><div class="decomp">sigara+yı (вин.) | bahçe+de | yak+acak+sın</div><div class="ru">Сигарету будешь курить (жечь) в саду, не внутри.</div></div>
+<div class="example-box"><div class="tr">Söndürmeden önce bütün mumları yakıyoruz.</div><div class="decomp">söndür+me+den önce | mum+lar+ı (вин.) | yak+ıyor+uz</div><div class="ru">Перед тем как гасить, мы зажигаем все свечи.</div></div>
+<div class="example-box"><div class="tr">Ortak kararla ışıkları söndürdük.</div><div class="decomp">ortak (общий) | söndür+dü+k</div><div class="ru">Общим решением мы выключили огни. (ortak из новых слов!)</div></div>
+<div class="tip"><strong>Однокоренные:</strong> yakıt (топливо), yangın (пожар), yakın (близкий — другой корень, не путай!). Антоним söndürmek — одно из твоих слабых слов, потренируй его рядом с yakmak.</div>
+</section>
+<section class="section">
+<h2>📖 Новая тема: На вокзале и в аэропорту</h2>
+<p style="color:#bbb;line-height:1.7;margin-bottom:14px">Сегодня осваиваем язык транспортных ситуаций: купить билет, уточнить расписание, понять объявление по громкоговорителю. Плюс подтягиваем грамматику, которая нужна именно здесь.</p>
+<h3>Ключевой словарь сцены</h3>
+<div class="vocab-grid">
+<div class="vocab-card" onclick="this.classList.toggle('revealed')"><div class="tr-word">bilet</div><div class="ru-word">билет</div></div>
+<div class="vocab-card" onclick="this.classList.toggle('revealed')"><div class="tr-word">tren</div><div class="ru-word">поезд</div></div>
+<div class="vocab-card" onclick="this.classList.toggle('revealed')"><div class="tr-word">uçak</div><div class="ru-word">самолёт</div></div>
+<div class="vocab-card" onclick="this.classList.toggle('revealed')"><div class="tr-word">peron</div><div class="ru-word">платформа / перрон</div></div>
+<div class="vocab-card" onclick="this.classList.toggle('revealed')"><div class="tr-word">kalkış</div><div class="ru-word">отправление / вылет</div></div>
+<div class="vocab-card" onclick="this.classList.toggle('revealed')"><div class="tr-word">varış</div><div class="ru-word">прибытие</div></div>
+<div class="vocab-card" onclick="this.classList.toggle('revealed')"><div class="tr-word">aktarma</div><div class="ru-word">пересадка</div></div>
+<div class="vocab-card" onclick="this.classList.toggle('revealed')"><div class="tr-word">rötar</div><div class="ru-word">опоздание (рейса/поезда)</div></div>
+<div class="vocab-card" onclick="this.classList.toggle('revealed')"><div class="tr-word">biniş kartı</div><div class="ru-word">посадочный талон</div></div>
+<div class="vocab-card" onclick="this.classList.toggle('revealed')"><div class="tr-word">bagaj</div><div class="ru-word">багаж</div></div>
+</div>
+<h3>Грамматика в контексте вокзала: аблатив + дательный</h3>
+<div class="formula">
+Откуда? → <span style="color:#e74c3c">-den / -dan</span> (аблатив)
+Куда? → <span style="color:#3498db">-e / -a</span> (датив)
+<br>Tren İstanbul'<span style="color:#e74c3c">dan</span> Ankara'<span style="color:#3498db">ya</span> gidiyor.
+</div>
+<div class="example-box"><div class="tr">Bilet gişesine gitmem lazım.</div><div class="decomp">gişe+si (3sg посс.) → gişesi+ne (дат.)</div><div class="ru">Мне нужно пойти к кассе.</div></div>
+<div class="example-box"><div class="tr">Uçak saat kaçta kalkıyor?</div><div class="decomp">kalkış → kalk+ıyor (настоящее)</div><div class="ru">В котором часу вылетает самолёт?</div></div>
+<div class="example-box"><div class="tr">Trende boş yer var mı?</div><div class="decomp">tren+de | boş yer = свободное место | var mı?</div><div class="ru">В поезде есть свободные места?</div></div>
+<div class="example-box"><div class="tr">Bu sefer geçici bir rötar var, kalıcı değil.</div><div class="decomp">geçici (временный) | kalıcı (постоянный) | değil</div><div class="ru">На этот раз задержка временная, не постоянная. (новые слова!)</div></div>
+<div class="example-box"><div class="tr">Ortak bilet alıp bölüşebiliriz.</div><div class="decomp">ortak (общий) | al+ıp | bölüş+ebiliriz (мы можем разделить)</div><div class="ru">Мы можем купить общий билет и разделить.</div></div>
+<div class="example-box"><div class="tr">İki gönüllü yolcu fazla bagajı taşıdı.</div><div class="decomp">gönüllü (добровольный) | yolcu (пассажир) | taşı+dı</div><div class="ru">Два добровольных пассажира унесли лишний багаж.</div></div>
+<div class="dikkat"><strong>DİKKAT!</strong> «Расписание» по-турецки — <strong>tarife</strong> или <strong>sefer saatleri</strong>. Слово «rötar» заимствовано из французского (retard). В современном турецком всё чаще говорят <strong>gecikme</strong> (от gecikmek — опаздывать).</div>
+<h3>Полезные фразы у кассы</h3>
+<div class="example-box"><div class="tr">İstanbul'a bir gidiş bileti lütfen.</div><div class="ru">Один билет до Стамбула, пожалуйста.</div></div>
+<div class="example-box"><div class="tr">Gidiş-dönüş mü, sadece gidiş mi?</div><div class="ru">Туда-обратно или только туда?</div></div>
+<div class="example-box"><div class="tr">Kaç numaralı perondan kalkıyor?</div><div class="ru">С какой платформы отправляется?</div></div>
+<div class="example-box"><div class="tr">Trende bagaj yeri ayırabilir miyim?</div><div class="ru">Могу ли я зарезервировать место для багажа в поезде?</div></div>
+</section>
+<section class="section">
+<h2>✍️ Упражнения по теме</h2>
+<div class="exercise">
+<p><strong>1.</strong> Выбери правильную форму: «Я летел(а) из Москвы.»</p>
+<div class="mc-options">
+<button class="mc-btn" data-correct="false" onclick="checkMC(this)">Moskova'da uçtum.</button>
+<button class="mc-btn" data-correct="false" onclick="checkMC(this)">Moskova'ya uçtum.</button>
+<button class="mc-btn" data-correct="true" onclick="checkMC(this)">Moskova'dan uçtum.</button>
+<button class="mc-btn" data-correct="false" onclick="checkMC(this)">Moskova'yı uçtum.</button>
+</div>
+<div class="hint">«Из» = аблатив -dan/-den; Moskova → задний гласный → -dan.</div>
+</div>
+<div class="exercise">
+<p><strong>2.</strong> Как сказать «Есть ли поезд в Анкару в пятницу?» Выбери правильный вариант:</p>
+<div class="mc-options">
+<button class="mc-btn" data-correct="false" onclick="checkMC(this)">Cuma günü Ankara'dan tren var mı?</button>
+<button class="mc-btn" data-correct="true" onclick="checkMC(this)">Cuma günü Ankara'ya tren var mı?</button>
+<button class="mc-btn" data-correct="false" onclick="checkMC(this)">Cuma günü Ankara'da tren var mı?</button>
+<button class="mc-btn" data-correct="false" onclick="checkMC(this)">Cuma günü Ankara'nın treni var mı?</button>
+</div>
+<div class="hint">Движение «в/до» Анкары = дательный -ya (Ankara + ya, т.к. заканчивается на гласный).</div>
+</div>
+<div class="exercise">
+<p><strong>3.</strong> Вставь нужный суффикс: «Самолёт прибыл <strong>в аэропорт</strong> (havalimanı).»</p>
+<input class="answer-input" id="ex3" type="text" placeholder="havalimanı + суффикс...">
+<button class="check-btn" onclick="checkInput('ex3','havalimanına','')">Проверить</button>
+<div class="feedback" id="ex3-fb"></div>
+<div class="hint">havalimanı оканчивается на гласный -ı (посессивный 3sg), датив добавляет -na: havalimanı + na.</div>
+</div>
+<div class="exercise">
+<p><strong>4.</strong> Переведи фразу кассира: «Это место уже занято, оно не свободное.» — используй <em>var/yok</em> или <em>değil</em>.</p>
+<div class="mc-options">
+<button class="mc-btn" data-correct="false" onclick="checkMC(this)">Bu yer doluydu, boş değildi.</button>
+<button class="mc-btn" data-correct="false" onclick="checkMC(this)">Bu yer boş, dolu değil.</button>
+<button class="mc-btn" data-correct="true" onclick="checkMC(this)">Bu yer dolu, boş değil.</button>
+<button class="mc-btn" data-correct="false" onclick="checkMC(this)">Bu yer yok, dolu değil.</button>
+</div>
+<div class="hint">dolu = занятый/полный, boş = пустой/свободный; отрицание прилагательного — değil.</div>
+</div>
+<div class="exercise" data-weak="davet">
+<p><strong>5.</strong> Вставь нужное слово: «Я получил(а) <strong>______</strong> на открытие нового вокзала.» (приглашение)</p>
+<input class="answer-input" id="ex5" type="text" placeholder="введи нужное слово">
+<button class="check-btn" onclick="checkInput('ex5','davet','davet')">Проверить</button>
+<div class="feedback" id="ex5-fb"></div>
+<div class="hint">davet = приглашение (сущ.); «получить приглашение» = davet aldım.</div>
+</div>
+<div class="exercise">
+<p><strong>6.</strong> Выбери правильную форму вопроса: «С которого перрона отправляется поезд?»</p>
+<div class="mc-options">
+<button class="mc-btn" data-correct="false" onclick="checkMC(this)">Kaç numaralı perona tren kalkıyor?</button>
+<button class="mc-btn" data-correct="true" onclick="checkMC(this)">Kaç numaralı perondan tren kalkıyor?</button>
+<button class="mc-btn" data-correct="false" onclick="checkMC(this)">Kaç numaralı peronda tren kalkıyor?</button>
+<button class="mc-btn" data-correct="false" onclick="checkMC(this)">Kaç numaralı peronu tren kalkıyor?</button>
+</div>
+<div class="hint">«С перрона» = движение от места = аблатив -dan.</div>
+</div>
+<div class="exercise" data-weak="geri">
+<p><strong>7.</strong> Переведи: «Рейс вернулся обратно из-за плохой погоды.» — Используй <em>geri dönmek</em> (вернуться назад) и причину <em>çünkü / kötü hava</em>.</p>
+<input class="answer-input" id="ex7" type="text" placeholder="введи перевод">
+<button class="check-btn" onclick="checkInput('ex7','Uçuş kötü hava yüzünden geri döndü','geri')">Проверить</button>
+<div class="feedback" id="ex7-fb"></div>
+<div class="hint">geri = назад/обратно; dön+dü = вернулся (-DI past, 3sg); «из-за» = yüzünden или nedeniyle.</div>
+</div>
+<div class="exercise" data-weak="üstlenmek">
+<p><strong>8.</strong> Что значит <strong>üstlenmek</strong> в этом контексте: «Havalimanı güvenliğini özel bir şirket üstlendi.» — Выбери:</p>
+<div class="mc-options">
+<button class="mc-btn" data-correct="false" onclick="checkMC(this)">Частная компания построила аэропорт.</button>
+<button class="mc-btn" data-correct="false" onclick="checkMC(this)">Частная компания покинула аэропорт.</button>
+<button class="mc-btn" data-correct="true" onclick="checkMC(this)">Частная компания взяла на себя охрану аэропорта.</button>
+<button class="mc-btn" data-correct="false" onclick="checkMC(this)">Частная компания проверила аэропорт.</button>
+</div>
+<div class="hint">üstlenmek = взять на себя / принять ответственность за что-либо.</div>
+</div>
+</section>
+<section class="section">
+<h2>🎨 Свободная продукция</h2>
+<p style="color:#bbb;line-height:1.7;margin-bottom:16px">Составь 4–5 предложений — мини-рассказ о поездке на поезде или перелёте. Используй опорные слова ниже.</p>
+<div style="background:#1e2030;border-radius:10px;padding:14px 18px;margin-bottom:16px;line-height:2">
+<span style="color:#f39c12;font-weight:600">Опорная лексика:</span><br>
+<span class="hl-green">karışmak</span> (вмешиваться) · <span class="hl-green">bağlanmak</span> (привязаться) · <span class="hl-green">geçici</span> (временный) · <span class="hl-green">kalıcı</span> (постоянный) · <span class="hl-green">ortak</span> (общий/совместный) · <span class="hl-orange">geri</span> (назад) · <span class="hl-orange">üzüntü</span> (грусть) · <span class="hl-orange">davet</span> (приглашение) · <span style="color:#9b59b6">peron, bilet, rötar, kalkış, varış</span>
+</div>
+<div style="background:#1a1c2a;border-radius:10px;padding:14px 18px;border:1px solid #2a2d40;line-height:2;font-size:0.9rem;color:#888">
+<strong style="color:#3498db">Шаблон-подсказка:</strong><br>
+Geçen hafta ______ istasyonuna gittim. Bilet almak için ______. Tren ______ dakika rötarlıydı; bu geçici bir sorundu. Peron ______ kalabalıktı (было многолюдно). Yolculuk boyunca ______.<br><br>
+<em>Попробуй добавить предложение с ortak или bağlanmak!</em>
+</div>
+</section>
+<section class="section">
+<h2>🆕 8 новых слов</h2>
+<p style="color:#888;font-size:0.88rem;margin-bottom:14px">Запомни — они появятся в следующих тренировках.</p>
+<div class="new-word-card">
+<div class="tw">karışmak <span style="color:#9b59b6;font-size:0.8rem">[гл.]</span></div>
+<div class="rw">вмешиваться / перемешиваться</div>
+<div class="ex">İşlerime karışma! — Не вмешивайся в мои дела! | Renkler karıştı. — Цвета перемешались.</div>
+</div>
+<div class="new-word-card">
+<div class="tw">bağlanmak <span style="color:#9b59b6;font-size:0.8rem">[гл.]</span></div>
+<div class="rw">привязываться / подключаться / присоединяться</div>
+<div class="ex">Bu şehre çok bağlandım. — Я очень привязался(ась) к этому городу. | İnternete bağlandım. — Я подключился(ась) к интернету.</div>
+</div>
+<div class="new-word-card">
+<div class="tw">yırtmak <span style="color:#9b59b6;font-size:0.8rem">[гл.]</span></div>
+<div class="rw">рвать / разрывать</div>
+<div class="ex">Bileti yırtma! — Не рви билет! | Kazağımı yırttım. — Я порвал(а) свой свитер.</div>
+</div>
+<div class="new-word-card">
+<div class="tw">yakmak <span style="color:#9b59b6;font-size:0.8rem">[гл.]</span></div>
+<div class="rw">жечь / зажигать / включать (свет)</div>
+<div class="ex">Işığı yak! — Включи свет! | Ateş yakmak burada yasak. — Разводить огонь здесь запрещено.</div>
+</div>
+<div class="new-word-card">
+<div class="tw">gönüllü <span style="color:#9b59b6;font-size:0.8rem">[прил./сущ.]</span></div>
+<div class="rw">добровольный / доброволец</div>
+<div class="ex">Gönüllü çalışıyor. — Он(а) работает добровольно. | Gönüllüler yardım etti. — Добровольцы помогли.</div>
+</div>
+<div class="new-word-card">
+<div class="tw">geçici <span style="color:#9b59b6;font-size:0.8rem">[прил.]</span></div>
+<div class="rw">временный / непостоянный</div>
+<div class="ex">Bu geçici bir çözüm. — Это временное решение. | Geçici rötar var. — Есть временная задержка.</div>
+</div>
+<div class="new-word-card">
+<div class="tw">kalıcı <span style="color:#9b59b6;font-size:0.8rem">[прил.]</span></div>
+<div class="rw">постоянный / долговременный</div>
+<div class="ex">Kalıcı bir değişiklik istiyorum. — Я хочу постоянного изменения. | Kalıcı hasar yok. — Постоянных повреждений нет.</div>
+</div>
+<div class="new-word-card">
+<div class="tw">ortak <span style="color:#9b59b6;font-size:0.8rem">[прил./сущ.]</span></div>
+<div class="rw">общий / совместный / партнёр</div>
+<div class="ex">Ortak karar aldık. — Мы приняли совместное решение. | İş ortağım. — Мой деловой партнёр.</div>
+</div>
+</section>
+<section class="section">
+<h2>🧭 Мини-ревью урока</h2>
+<div class="review-item"><strong>1. Аблатив -den/-dan</strong> — «откуда»/«с»: Moskova'dan (из Москвы), perondan (с платформы). После жёстких согласных: -tan/-ten.</div>
+<div class="review-item"><strong>2. Датив -e/-a</strong> — «куда»/«к»: Ankara'ya (в Анкару), gişeye (к кассе), havalimanına (в аэропорт). После гласного добавляется -ya/-ye.</div>
+<div class="review-item"><strong>3. yakmak vs söndürmek</strong> — зажигать и гасить: пара антонимов, оба управляют винительным. yak- оканчивается на k → -DI превращается в -TI.</div>
+<div class="review-item"><strong>4. geçici ↔ kalıcı</strong> — временный ↔ постоянный. Частотная оппозиция в новостях, объявлениях, переговорах.</div>
+<div class="review-item"><strong>5. Типичная ошибка:</strong> путать локатив (-de = ГДЕ?) с дативом (-e = КУДА?). Tren istasyonunda = я нахожусь на вокзале. Tren istasyonuna = я иду на вокзал.</div>
+</section>
+<div class="learned-section" id="learned-section">
+<h3>✅ Закрыть выученные</h3>
+<p style="color:#ccc;font-size:0.9rem;margin-bottom:8px">Ты ответил(а) правильно на эти слабые слова. Отправь команду боту — они уйдут из weak_words автоматически:</p>
+<code class="learned-cmd" id="learned-cmd">/learned ...</code>
+<button class="copy-btn" onclick="copyLearned()">📋 Скопировать</button>
+<p style="color:#666;font-size:0.8rem;margin-top:8px">Пришли это сообщение боту в Telegram.</p>
+</div>
+</div>
+<script>
+const trainerState = { correct: 0, total: 0, weak: [], totalQuestions: 22 };
+const weakAnswers = {};
+
+function trainerMC(btn, isCorrect, word) {
+  btn.parentElement.querySelectorAll('.mc-btn').forEach(b => { b.disabled = true; b.style.opacity = '0.55'; });
+  btn.style.opacity = '1';
+  if (isCorrect) {
+    btn.classList.add('correct-choice');
+    trainerState.correct++;
+    if (btn.closest('[data-weak]')) {
+      const w = btn.closest('[data-weak]').dataset.weak;
+      if (!weakAnswers[w]) weakAnswers[w] = 0;
+      weakAnswers[w]++;
+    }
+  } else {
+    btn.classList.add('wrong-choice');
+    trainerState.weak.push(word);
+    btn.parentElement.querySelectorAll('.mc-btn[data-correct="true"]').forEach(b => b.classList.add('correct-choice'));
+  }
+  trainerState.total++;
+  updateTrainerScore();
+}
+
+function trainerType(inputId, correct, word) {
+  const el = document.getElementById(inputId);
+  const fb = document.getElementById(inputId + '-fb');
+  const val = el.value.trim();
+  const ok = val.toLowerCase() === correct.toLowerCase();
+  if (ok) {
+    el.classList.add('correct');
+    fb.className = 'feedback ok'; fb.textContent = '✓ Верно!';
+    trainerState.correct++;
+    if (word) {
+      if (!weakAnswers[word]) weakAnswers[word] = 0;
+      weakAnswers[word]++;
+    }
+  } else {
+    el.classList.add('wrong');
+    fb.className = 'feedback err'; fb.textContent = '✗ Правильно: ' + correct;
+    if (word) trainerState.weak.push(word);
+  }
+  el.disabled = true;
+  document.querySelectorAll('.check-btn').forEach(b => { if(b.getAttribute('onclick') && b.getAttribute('onclick').includes("'"+inputId+"'")) b.disabled = true; });
+  trainerState.total++;
+  updateTrainerScore();
+}
+
+let matchSel = null;
+let matchCorrect = 0;
+function matchSelect(card) {
+  if (card.classList.contains('matched-ok')) return;
+  if (!matchSel) { matchSel = card; card.classList.add('selected'); return; }
+  if (matchSel === card) { card.classList.remove('selected'); matchSel = null; return; }
+  if (matchSel.dataset.id === card.dataset.id && matchSel.dataset.side !== card.dataset.side) {
+    matchSel.classList.remove('selected'); matchSel.classList.add('matched-ok');
+    card.classList.add('matched-ok');
+    trainerState.correct++;
+    matchCorrect++;
+    matchSel = null;
+    if (matchCorrect === 6) { trainerState.total++; updateTrainerScore(); }
+  } else {
+    const wrong1 = matchSel, wrong2 = card;
+    wrong1.classList.add('matched-fail'); wrong2.classList.add('matched-fail');
+    setTimeout(() => { wrong1.classList.remove('matched-fail','selected'); wrong2.classList.remove('matched-fail'); }, 500);
+    trainerState.weak.push(matchSel.textContent.trim());
+    if (matchCorrect < 6) { trainerState.total++; updateTrainerScore(); }
+    matchSel = null;
+  }
+}
+
+function updateTrainerScore() {
+  document.getElementById('t-score').textContent = trainerState.correct;
+  if (trainerState.total >= trainerState.totalQuestions) showTrainerSummary();
+}
+
+function showTrainerSummary() {
+  const pct = Math.round(100 * trainerState.correct / trainerState.totalQuestions);
+  let verdict;
+  if (pct >= 90) verdict = '🏆 Великолепно!';
+  else if (pct >= 70) verdict = '✅ Хорошо.';
+  else if (pct >= 50) verdict = '⚡ Норм, но нужно ещё прокрутить.';
+  else verdict = '🔄 Вернёмся к этим словам в следующих тренировках.';
+  const weak = [...new Set(trainerState.weak)].slice(0,8);
+  const weakHTML = weak.length ? `<div class="weak-list">Слабые места: ${weak.join(', ')}</div>` : '';
+  const sum = document.getElementById('t-summary');
+  sum.classList.add('shown');
+  const tgWords = encodeURIComponent(weak.join(' '));
+  const tgLink = weak.length ? `<div style="margin-top:12px"><a href="https://t.me/myturkish_tutor_bot?text=%2Fweak+${tgWords}" style="background:#2980b9;color:#fff;padding:7px 14px;border-radius:8px;text-decoration:none;font-size:0.85rem">📤 Отметить как слабые в боте</a></div>` : '';
+  sum.innerHTML = `<div class="verdict">${verdict} ${trainerState.correct}/${trainerState.totalQuestions} (${pct}%)</div>${weakHTML}${tgLink}`;
+}
+
+const weakCorrect = {};
+function checkMC(btn) {
+  const isCorrect = btn.dataset.correct === 'true';
+  btn.parentElement.querySelectorAll('.mc-btn').forEach(b => { b.disabled = true; b.style.opacity='0.55'; });
+  btn.style.opacity = '1';
+  if (isCorrect) {
+    btn.classList.add('correct-choice');
+    const ex = btn.closest('[data-weak]');
+    if (ex) { const w = ex.dataset.weak; weakCorrect[w] = (weakCorrect[w]||0) + 1; checkLearnedSection(); }
+  } else {
+    btn.classList.add('wrong-choice');
+    btn.parentElement.querySelectorAll('.mc-btn[data-correct="true"]').forEach(b => b.classList.add('correct-choice'));
+  }
+}
+
+function checkInput(id, correct, weakWord) {
+  const el = document.getElementById(id);
+  const fb = document.getElementById(id+'-fb');
+  if (!el || !fb) return;
+  const val = el.value.trim();
+  const ok = val.toLowerCase() === correct.toLowerCase();
+  if (ok) {
+    el.classList.add('correct');
+    fb.className = 'feedback ok'; fb.textContent = '✓ Верно!';
+    if (weakWord) { weakCorrect[weakWord] = (weakCorrect[weakWord]||0)+1; checkLearnedSection(); }
+  } else {
+    el.classList.add('wrong');
+    fb.className = 'feedback err'; fb.textContent = '✗ Правильно: ' + correct;
+  }
+  el.disabled = true;
+  checkLearnedSection();
+}
+
+function checkLearnedSection() {
+  const learned = Object.entries(weakCorrect).filter(([w,c]) => c >= 1).map(([w]) => w);
+  if (learned.length === 0) return;
+  const sec = document.getElementById('learned-section');
+  const cmd = document.getElementById('learned-cmd');
+  cmd.textContent = '/learned ' + learned.join(' ');
+  sec.style.display = 'block';
+}
+
+function copyLearned() {
+  const cmd = document.getElementById('learned-cmd').textContent;
+  navigator.clipboard.writeText(cmd).then(() => {
+    const btn = document.querySelector('.copy-btn');
+    btn.textContent = '✅ Скопировано!';
+    setTimeout(() => btn.textContent = '📋 Скопировать', 2000);
+  });
+}
+
+document.querySelectorAll('.mc-options').forEach(opts => {
+  const btns = [...opts.querySelectorAll('.mc-btn')];
+  for (let i = btns.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [btns[i], btns[j]] = [btns[j], btns[i]];
+  }
+  btns.forEach(b => opts.appendChild(b));
+});
+</script>
+</body>
+</html>

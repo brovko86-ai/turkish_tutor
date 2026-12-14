@@ -4311,6 +4311,45 @@
     "ablative -den/-dan",
     "possessive suffix"
   ],
-  "pending_manifest": null,
-  "pending_since": null
+  "pending_manifest": {
+    "lesson_number": 63,
+    "lesson_title": "НА ВОКЗАЛЕ И В АЭРОПОРТУ — билеты, расписание, объявления",
+    "session_number": 1,
+    "is_new_lesson": true,
+    "new_words": [
+      {
+        "tr": "karışmak",
+        "ru": "вмешиваться / перемешиваться"
+      },
+      {
+        "tr": "bağlanmak",
+        "ru": "привязываться / подключаться"
+      },
+      {
+        "tr": "yırtmak",
+        "ru": "рвать / разрывать"
+      },
+      {
+        "tr": "yakmak",
+        "ru": "жечь / зажигать / включать (свет)"
+      },
+      {
+        "tr": "gönüllü",
+        "ru": "добровольный / доброволец"
+      },
+      {
+        "tr": "geçici",
+        "ru": "временный / непостоянный"
+      },
+      {
+        "tr": "kalıcı",
+        "ru": "постоянный / долговременный"
+      },
+      {
+        "tr": "ortak",
+        "ru": "общий / партнёр / совместный"
+      }
+    ]
+  },
+  "pending_since": "2026-12-14"
 }
