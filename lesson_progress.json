@@ -1,49 +1,49 @@
 {
-  "current_lesson": 61,
-  "lesson_title": "У ВРАЧА — симптомы, жалобы, запись на приём",
+  "current_lesson": 62,
+  "lesson_title": "В КАФЕ И РЕСТОРАНЕ — заказ, счёт, предпочтения",
   "session_number": 1,
-  "date": "2026-11-27",
+  "date": "2026-12-05",
   "vocabulary_bank": {
     "active": [
       {
-        "tr": "vurmak",
-        "ru": "ударять / бить",
-        "introduced": "2026-11-27"
+        "tr": "toplanmak",
+        "ru": "собираться / встречаться (о людях)",
+        "introduced": "2026-12-05"
       },
       {
-        "tr": "indirmek",
-        "ru": "опускать / снижать / скачивать",
-        "introduced": "2026-11-27"
+        "tr": "bölmek",
+        "ru": "делить / разделять",
+        "introduced": "2026-12-05"
       },
       {
-        "tr": "yerleştirmek",
-        "ru": "размещать / устанавливать",
-        "introduced": "2026-11-27"
+        "tr": "birleştirmek",
+        "ru": "объединять / совмещать",
+        "introduced": "2026-12-05"
       },
       {
-        "tr": "yerleşmek",
-        "ru": "обосноваться / поселиться",
-        "introduced": "2026-11-27"
+        "tr": "ayırmak",
+        "ru": "разделять / откладывать / резервировать",
+        "introduced": "2026-12-05"
       },
       {
-        "tr": "sınır",
-        "ru": "граница / предел",
-        "introduced": "2026-11-27"
+        "tr": "istisna",
+        "ru": "исключение",
+        "introduced": "2026-12-05"
       },
       {
-        "tr": "engel",
-        "ru": "препятствие / помеха",
-        "introduced": "2026-11-27"
+        "tr": "benzer",
+        "ru": "похожий / аналогичный",
+        "introduced": "2026-12-05"
       },
       {
-        "tr": "tehlike",
-        "ru": "опасность",
-        "introduced": "2026-11-27"
+        "tr": "farklı",
+        "ru": "другой / различный",
+        "introduced": "2026-12-05"
       },
       {
-        "tr": "yöntem",
-        "ru": "метод / способ",
-        "introduced": "2026-11-27"
+        "tr": "zorunlu",
+        "ru": "обязательный / вынужденный",
+        "introduced": "2026-12-05"
       }
     ],
     "long_term": [
@@ -4030,6 +4030,54 @@
         "ru": "сожаление / раскаяние",
         "introduced": "2026-11-11",
         "moved": "2026-11-27"
+      },
+      {
+        "tr": "vurmak",
+        "ru": "ударять / бить",
+        "introduced": "2026-11-27",
+        "moved": "2026-12-05"
+      },
+      {
+        "tr": "indirmek",
+        "ru": "опускать / снижать / скачивать",
+        "introduced": "2026-11-27",
+        "moved": "2026-12-05"
+      },
+      {
+        "tr": "yerleştirmek",
+        "ru": "размещать / устанавливать",
+        "introduced": "2026-11-27",
+        "moved": "2026-12-05"
+      },
+      {
+        "tr": "yerleşmek",
+        "ru": "обосноваться / поселиться",
+        "introduced": "2026-11-27",
+        "moved": "2026-12-05"
+      },
+      {
+        "tr": "sınır",
+        "ru": "граница / предел",
+        "introduced": "2026-11-27",
+        "moved": "2026-12-05"
+      },
+      {
+        "tr": "engel",
+        "ru": "препятствие / помеха",
+        "introduced": "2026-11-27",
+        "moved": "2026-12-05"
+      },
+      {
+        "tr": "tehlike",
+        "ru": "опасность",
+        "introduced": "2026-11-27",
+        "moved": "2026-12-05"
+      },
+      {
+        "tr": "yöntem",
+        "ru": "метод / способ",
+        "introduced": "2026-11-27",
+        "moved": "2026-12-05"
       }
     ]
   },
@@ -4086,9 +4134,10 @@
     58,
     59,
     60,
-    61
+    61,
+    62
   ],
-  "next_lesson": 62,
+  "next_lesson": 63,
   "weak_words": [
     {
       "tr": "ilerlemek",
@@ -4262,45 +4311,6 @@
     "ablative -den/-dan",
     "possessive suffix"
   ],
-  "pending_manifest": {
-    "lesson_number": 62,
-    "lesson_title": "В КАФЕ И РЕСТОРАНЕ — заказ, счёт, предпочтения",
-    "session_number": 1,
-    "is_new_lesson": true,
-    "new_words": [
-      {
-        "tr": "toplanmak",
-        "ru": "собираться / встречаться (о людях)"
-      },
-      {
-        "tr": "bölmek",
-        "ru": "делить / разделять"
-      },
-      {
-        "tr": "birleştirmek",
-        "ru": "объединять / совмещать"
-      },
-      {
-        "tr": "ayırmak",
-        "ru": "разделять / откладывать / резервировать"
-      },
-      {
-        "tr": "istisna",
-        "ru": "исключение"
-      },
-      {
-        "tr": "benzer",
-        "ru": "похожий / аналогичный"
-      },
-      {
-        "tr": "farklı",
-        "ru": "другой / различный"
-      },
-      {
-        "tr": "zorunlu",
-        "ru": "обязательный / вынужденный"
-      }
-    ]
-  },
-  "pending_since": "2026-12-05"
+  "pending_manifest": null,
+  "pending_since": null
 }
