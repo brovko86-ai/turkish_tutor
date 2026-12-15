@@ -4360,6 +4360,45 @@
     "ablative -den/-dan",
     "possessive suffix"
   ],
-  "pending_manifest": null,
-  "pending_since": null
+  "pending_manifest": {
+    "lesson_number": 64,
+    "lesson_title": "В БАНКЕ И НА ПОЧТЕ — переводы, очереди, документы",
+    "session_number": 1,
+    "is_new_lesson": true,
+    "new_words": [
+      {
+        "tr": "yanmak",
+        "ru": "гореть / сгорать (нпх.)"
+      },
+      {
+        "tr": "dolmak",
+        "ru": "наполняться / заполняться"
+      },
+      {
+        "tr": "boşaltmak",
+        "ru": "опустошать / освобождать"
+      },
+      {
+        "tr": "süpürmek",
+        "ru": "подметать / мести"
+      },
+      {
+        "tr": "bağımsız",
+        "ru": "независимый / самостоятельный"
+      },
+      {
+        "tr": "çevre",
+        "ru": "окружающая среда / окружение"
+      },
+      {
+        "tr": "devlet",
+        "ru": "государство / государственный"
+      },
+      {
+        "tr": "hukuk",
+        "ru": "право / юриспруденция / закон"
+      }
+    ]
+  },
+  "pending_since": "2026-12-16"
 }
