@@ -4409,6 +4409,45 @@
     "ablative -den/-dan",
     "possessive suffix"
   ],
-  "pending_manifest": null,
-  "pending_since": null
+  "pending_manifest": {
+    "lesson_number": 65,
+    "lesson_title": "ПОКУПКА ОДЕЖДЫ — примерка, размеры, торг",
+    "session_number": 1,
+    "is_new_lesson": true,
+    "new_words": [
+      {
+        "tr": "ütülemek",
+        "ru": "гладить (утюгом)"
+      },
+      {
+        "tr": "giymek",
+        "ru": "надевать / носить (одежду)"
+      },
+      {
+        "tr": "takmak",
+        "ru": "прикреплять / надевать (аксессуар)"
+      },
+      {
+        "tr": "dikmek",
+        "ru": "шить / сажать (растение)"
+      },
+      {
+        "tr": "hak",
+        "ru": "право / заслуга"
+      },
+      {
+        "tr": "görev",
+        "ru": "обязанность / задание / долг"
+      },
+      {
+        "tr": "gelişme",
+        "ru": "развитие / прогресс / новость"
+      },
+      {
+        "tr": "değişim",
+        "ru": "изменение / обмен"
+      }
+    ]
+  },
+  "pending_since": "2026-12-18"
 }
