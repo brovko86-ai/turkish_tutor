@@ -11,6 +11,7 @@ import json
 import os
 import re
 import sys
+from html import escape
 from pathlib import Path
 
 import anthropic
@@ -596,6 +597,10 @@ def _build_user_message(today: str, progress: dict, style: str,
         "слова. Если задание — вставить `gittim`, hint описывает "
         "правило (`-DI` past + личное окончание `-m`, корень `git`), "
         "но **не называет** `gittim` ни одной буквой.\n"
+        "- **Условие однозначно задаёт ответ.** В «вставь слово» "
+        "пропуск только в турецкой фразе, русский перевод полный, без "
+        "`___`. В «переведи» эталон переводит ВСЁ данное предложение: "
+        "нельзя дать «Она надела новое платье» и ждать `Elbiseyi giydi`.\n"
         "- **Правильные ответы в `checkInput(...)` и `data-correct=` "
         "не должны содержать опечаток.** Проверяй каждое слово "
         "побуквенно. В 2026-06-11 был `toplatttı` (3 t) вместо "
@@ -998,6 +1003,67 @@ _MC_BTN_RE = re.compile(
     r'<button[^>]*class="[^"]*mc-btn[^"]*"([^>]*)>([^<]+)</button>',
     re.IGNORECASE,
 )
+
+
+_TYPED_ANSWER_RE = re.compile(
+    r"""\w+\(\s*'[^']*'\s*,\s*'[^']*'\s*,\s*'([^']+)'"""
+)
+_RU_GAP_RE = re.compile(r"[«(]([^«»()]*_{2,}[^«»()]*)[»)]")
+_PARTIAL_TRANSLATION_RE = re.compile(
+    r"(«[^»]*[а-яё][^»]*»)\s*[—–-]\s*переведи\s+([^<«»,]{0,30})(<em>.*?</em>)",
+    re.IGNORECASE | re.DOTALL,
+)
+
+
+def _word_translations(progress: dict, manifest: dict) -> dict[str, str]:
+    bank = progress.get("vocabulary_bank", {}) or {}
+    out: dict[str, str] = {}
+    for bucket in (manifest.get("new_words"), bank.get("active"),
+                   bank.get("long_term"), progress.get("weak_words")):
+        for w in bucket or []:
+            tr = (w.get("tr") or "").strip().lower()
+            if tr and w.get("ru"):
+                out.setdefault(tr, w["ru"])
+    return out
+
+
+def _clarify_prompts(html: str, progress: dict, manifest: dict) -> str:
+    """Чинит нерешаемые условия кодом, без платного retry.
+
+    1. Слово вырезано и из турецкой фразы, и из перевода: дописываем перевод.
+    2. Дано всё предложение, а эталон только на его часть: просим только часть.
+    """
+    translations = _word_translations(progress, manifest)
+    chunks = re.split(r'(?=<div[^>]*class="exercise)', html)
+    for i, chunk in enumerate(chunks):
+        answer = _TYPED_ANSWER_RE.search(chunk)
+        field = re.search(r"<input\b", chunk)
+        if not answer or not field:
+            continue
+        prompt, rest = chunk[:field.start()], chunk[field.start():]
+        plain = re.sub(r"<[^>]+>", "", prompt)
+        ru_gaps = [g for g in _RU_GAP_RE.findall(plain)
+                   if re.search(r"[а-яё]", g, re.I)
+                   and not re.search(r"[a-zçğıöşü]", g, re.I)]
+        if ru_gaps and re.search(r"_{2,}", _RU_GAP_RE.sub("", plain)):
+            word = answer.group(1).strip().lower()
+            # пометки в скобках с турецкими формами выдают ответ
+            ru = re.sub(r"\s*\([^)]*[a-zçğıöşü][^)]*\)", "",
+                        translations.get(word, ""), flags=re.I)
+            if ru:
+                note = (f'<div class="gap-ru" style="margin-bottom:10px">'
+                        f'Нужное слово: <strong>{escape(ru)}</strong></div>')
+                # поле обычно лежит в flex-строке: подпись ставим над ней
+                row = re.search(r"<div[^>]*>\s*$", prompt)
+                at = row.start() if row else len(prompt)
+                prompt = prompt[:at] + note + prompt[at:]
+            else:
+                print(f"[prompts] нет перевода для пропуска: {word}",
+                      file=sys.stderr)
+        prompt = _PARTIAL_TRANSLATION_RE.sub(
+            r"Контекст: \1<br>Переведи <strong>только</strong> \2\3", prompt)
+        chunks[i] = prompt + rest
+    return "".join(chunks)
 
 
 def _check_mc_options(html: str) -> list[str]:
@@ -1408,6 +1474,7 @@ def generate(mode: str) -> int:
         return 2
 
     common.TRAININGS_DIR.mkdir(parents=True, exist_ok=True)
+    html = _clarify_prompts(html, progress, manifest)
     minified = _minify_html(html)
     saved_bytes = len(html) - len(minified)
     if saved_bytes > 0:
