@@ -4458,6 +4458,45 @@
     "ablative -den/-dan",
     "possessive suffix"
   ],
-  "pending_manifest": null,
-  "pending_since": null
+  "pending_manifest": {
+    "lesson_number": 66,
+    "lesson_title": "ВОСПОМИНАНИЯ И ЭМОЦИИ — рассказываем о прошлом, выражаем чувства",
+    "session_number": 1,
+    "is_new_lesson": true,
+    "new_words": [
+      {
+        "tr": "örmek",
+        "ru": "вязать / плести"
+      },
+      {
+        "tr": "resim yapmak",
+        "ru": "рисовать / писать картину"
+      },
+      {
+        "tr": "şarkı söylemek",
+        "ru": "петь (песню)"
+      },
+      {
+        "tr": "satmak",
+        "ru": "продавать"
+      },
+      {
+        "tr": "yenilgi",
+        "ru": "поражение"
+      },
+      {
+        "tr": "zafer",
+        "ru": "победа"
+      },
+      {
+        "tr": "anı",
+        "ru": "воспоминание"
+      },
+      {
+        "tr": "geçmiş",
+        "ru": "прошлое"
+      }
+    ]
+  },
+  "pending_since": "2026-12-23"
 }
