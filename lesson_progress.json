@@ -4483,6 +4483,45 @@
     "ablative -den/-dan",
     "possessive suffix"
   ],
-  "pending_manifest": null,
-  "pending_since": null
+  "pending_manifest": {
+    "lesson_number": 67,
+    "lesson_title": "ДЕНЬГИ И ВРЕМЯ — финансовые фразы, наречия времени и степени",
+    "session_number": 1,
+    "is_new_lesson": true,
+    "new_words": [
+      {
+        "tr": "borç almak",
+        "ru": "брать в долг / занимать"
+      },
+      {
+        "tr": "kiraya vermek",
+        "ru": "сдавать в аренду"
+      },
+      {
+        "tr": "yatırım yapmak",
+        "ru": "инвестировать / вкладывать"
+      },
+      {
+        "tr": "fiyat sormak",
+        "ru": "спрашивать цену"
+      },
+      {
+        "tr": "şimdilik",
+        "ru": "пока / на данный момент"
+      },
+      {
+        "tr": "giderek",
+        "ru": "постепенно / всё больше"
+      },
+      {
+        "tr": "hâlâ",
+        "ru": "всё ещё / по-прежнему"
+      },
+      {
+        "tr": "zaten",
+        "ru": "и так / уже / всё равно"
+      }
+    ]
+  },
+  "pending_since": "2026-12-24"
 }
